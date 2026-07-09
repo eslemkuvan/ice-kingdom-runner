@@ -1,0 +1,29 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/timing.properties
+*.log
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Node / Vite frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.cache/
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+
+# Environment and local-only files
+.env
+.env.*
+!.env.example
+
+# OS / editor / temporary files
+Thumbs.db
+*.tmp
+*.temp
+*.swp
